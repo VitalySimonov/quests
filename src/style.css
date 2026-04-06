@@ -107,12 +107,8 @@ body {
   --fw-card-w: 120px;
   --fw-card-h: 208px;
   --fw-gap: 4px;
-  --fw-pointer-band: 20px;
   height: calc(var(--fw-card-h) + var(--fw-pointer-band));
   overflow: hidden;
-  border-radius: 8px;
-  background: #1e2025;
-  border: 1px solid #2e3139;
 }
 
 .fortune-wheel__strip {
